@@ -1,0 +1,61 @@
+{
+  "candidates": {
+    "logistic": {
+      "uncalibrated": {
+        "roc_auc": 0.8429538350254462,
+        "pr_auc": 0.6344381688852759,
+        "brier": 0.13772040827628623,
+        "ece": 0.025564463127817166,
+        "n": 1409,
+        "churn_rate": 0.2654364797728886
+      },
+      "calibrated": {
+        "roc_auc": 0.8425947454080447,
+        "pr_auc": 0.6292461751044762,
+        "brier": 0.1385624400115084,
+        "ece": 0.024907270798250267,
+        "n": 1409,
+        "churn_rate": 0.2654364797728886
+      }
+    },
+    "gradient_boosting": {
+      "uncalibrated": {
+        "roc_auc": 0.8381642512077295,
+        "pr_auc": 0.6452335017516672,
+        "brier": 0.13848160098160084,
+        "ece": 0.025633610684004025,
+        "n": 1409,
+        "churn_rate": 0.2654364797728886
+      },
+      "calibrated": {
+        "roc_auc": 0.8396406520447441,
+        "pr_auc": 0.6487206266776294,
+        "brier": 0.1375938196969471,
+        "ece": 0.016637336239797955,
+        "n": 1409,
+        "churn_rate": 0.2654364797728886
+      }
+    }
+  },
+  "served_model": {
+    "name": "logistic (isotonic calibration)",
+    "test": {
+      "roc_auc": 0.8425947454080447,
+      "pr_auc": 0.6292461751044762,
+      "brier": 0.1385624400115084,
+      "ece": 0.024907270798250267,
+      "n": 1409,
+      "churn_rate": 0.2654364797728886
+    },
+    "economics": {
+      "offer_cost": 10.0,
+      "saved_value": 200.0,
+      "success_rate": 0.3,
+      "threshold": 0.16,
+      "validation_value": 12300.0,
+      "test_value": 12650.0,
+      "test_value_contact_everyone": 8350.0,
+      "test_share_contacted": 0.5202271114265437
+    }
+  }
+}
