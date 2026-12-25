@@ -1,4 +1,6 @@
-# Churn Risk API
+# Churn Risk API: Customer Churn Prediction Service
+
+[![tests](https://github.com/marwa20001/churn-risk-api/actions/workflows/tests.yml/badge.svg)](https://github.com/marwa20001/churn-risk-api/actions/workflows/tests.yml)
 
 A complete, deployable churn-prediction service: data cleaning, model comparison, probability calibration, a **cost-based retention decision**, per-customer reasons, a REST API with input validation, tests, Docker and CI.
 
