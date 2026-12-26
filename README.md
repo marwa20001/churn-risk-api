@@ -8,7 +8,7 @@ The goal is not only to predict who will leave, but to answer the operational qu
 
 ## Data
 
-[IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d) sample dataset: 7,043 customers, 19 features (contract, tenure, services, billing), 26.5% churn. The training script downloads it on first run. It is not committed here.
+[IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d) sample dataset: 7,043 customers, 19 features (contract, tenure, services, billing), 26.5% churn. The training script downloads it on first run. It is not committed here. The dataset is published by IBM under the Apache License 2.0.
 
 ## Approach
 
